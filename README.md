@@ -1,4 +1,3 @@
-# WOMENSAFETY1
 # Women Safety Analytics — Real-Time Distress Detection
 
 Computer vision pipeline that fuses **facial-expression analysis** and
